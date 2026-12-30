@@ -85,9 +85,13 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
 .hero__meta small{font-size:12px;color:var(--muted);letter-spacing:.02em}
 .hero__art{position:relative;aspect-ratio:5/5.4;border-radius:var(--radius-lg);overflow:hidden;background:radial-gradient(120% 90% at 78% 18%,#E8D8C4 0%,rgba(232,216,196,0) 58%),radial-gradient(90% 80% at 12% 88%,#DCC5AC 0%,rgba(220,197,172,0) 60%),linear-gradient(160deg,#F2E9DD 0%,#E4D5C2 100%);border:1px solid var(--line)}
 .hero__art::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(20,17,14,.055) 1px,transparent 1px);background-size:20px 20px;opacity:.6}
-.hero__disc{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;right:-12%;top:8%;background:radial-gradient(circle at 34% 30%,#C97A4E,#A64B2A 62%,#7E3520 100%);box-shadow:inset -18px -22px 46px rgba(0,0,0,.28),0 30px 60px -30px rgba(166,75,42,.7)}
-.hero__ring{position:absolute;width:46%;aspect-ratio:1;border-radius:50%;left:6%;bottom:12%;border:1px solid rgba(20,17,14,.18)}
-.hero__ring::after{content:'';position:absolute;inset:22%;border-radius:50%;border:1px solid rgba(20,17,14,.12)}
+.hero__img{
+  position:absolute;width:62%;aspect-ratio:1;border-radius:50%;
+  right:-12%;top:8%;
+  background-image:url('https://raw.githubusercontent.com/hamzazahid-dev/Track-Kharcha/main/IMG_f704ecc4-6b17-4862-8dd2-50fcc9fc0065.jpg');
+  background-size:cover;background-position:center;
+  box-shadow:inset -18px -22px 46px rgba(0,0,0,.28),0 30px 60px -30px rgba(166,75,42,.7);
+}
 .hero__card{position:absolute;left:6%;top:9%;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);min-width:168px;animation:float 7s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .hero__card small{display:block;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:7px}
@@ -137,9 +141,16 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
 .editorial__list span{font-size:11px;letter-spacing:.16em;color:#7F9484;font-weight:700;padding-top:3px;min-width:26px}
 .editorial__list b{display:block;color:#fff;font-weight:600;font-size:15px;margin-bottom:4px}
 .editorial__list small{color:#9DB0A0;font-size:13.5px;line-height:1.6;display:block}
-.editorial__art{aspect-ratio:1/1.05;border-radius:var(--radius-lg);overflow:hidden;position:relative;background:radial-gradient(90% 70% at 20% 15%,rgba(255,255,255,.14),transparent 60%),linear-gradient(150deg,#3A4A3E,#243029);border:1px solid rgba(255,255,255,.1)}
-.editorial__art::before{content:'';position:absolute;width:52%;aspect-ratio:1;border-radius:50%;left:50%;top:46%;transform:translate(-50%,-50%);background:radial-gradient(circle at 36% 30%,#D8935F,#A64B2A 60%,#6E2F1B);box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
-.editorial__art::after{content:'';position:absolute;left:50%;bottom:16%;transform:translateX(-50%);width:56%;height:1px;background:rgba(255,255,255,.18)}
+.editorial__art{aspect-ratio:1/1.05;border-radius:var(--radius-lg);overflow:hidden;position:relative;background:linear-gradient(150deg,#3A4A3E,#243029);border:1px solid rgba(255,255,255,.1)}
+.editorial__art::before{
+  content:'';position:absolute;inset:0;
+  background-image:url('https://raw.githubusercontent.com/hamzazahid-dev/Track-Kharcha/main/supplies-composition-with-blue-background_23-2149491454.jpg');
+  background-size:cover;background-position:center;
+}
+.editorial__art::after{
+  content:'';position:absolute;left:50%;bottom:16%;transform:translateX(-50%);
+  width:56%;height:1px;background:rgba(255,255,255,.18);
+}
 @media(max-width:960px){.editorial{padding:60px 0}.editorial__grid{grid-template-columns:1fr;gap:40px}.editorial__art{aspect-ratio:4/3}}
 
 .footer{background:#100E0C;color:#9A9289;padding:70px 0 32px;font-size:14px}
@@ -284,7 +295,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
 </div>
 
 <div class="announce" id="announceBar">
-  Free shipping on orders over <b>$75</b> &nbsp;·&nbsp; 30-day returns &nbsp;·&nbsp; Lifetime guarantee
+  Free delivery on orders over <b>Rs. 2,500</b> &nbsp;·&nbsp; 7-day returns &nbsp;·&nbsp; Cash on delivery
 </div>
 
 <header class="header" id="header">
@@ -321,28 +332,27 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     <div class="wrap">
       <div class="hero__grid">
         <div>
-          <div class="eyebrow">Small-batch kitchen tools</div>
+          <div class="eyebrow">Smart kitchen essentials</div>
           <h1>Tools worth <em>keeping</em>.</h1>
-          <p>Carbon steel, cast iron, oiled walnut. We make and source kitchenware that survives daily use — no coatings that peel, no handles that loosen in a year.</p>
+          <p>Choppers, graters, organisers and everyday helpers — picked for daily use in real kitchens, at prices that make sense.</p>
           <div class="hero__cta">
             <a href="#shop" class="btn">Shop the collection</a>
             <a href="#story" class="btn btn--ghost">Why we exist</a>
           </div>
           <div class="hero__meta">
             <div><strong>4.9</strong><small>1,240 reviews</small></div>
-            <div><strong>12yr</strong><small>Average tool life</small></div>
             <div><strong>48h</strong><small>Dispatch time</small></div>
+            <div><strong>COD</strong><small>Cash on delivery</small></div>
           </div>
         </div>
         <div class="hero__art">
-          <div class="hero__disc"></div>
-          <div class="hero__ring"></div>
+          <div class="hero__img"></div>
           <div class="hero__card">
             <small>Bestseller</small>
-            <b>The Everyday Knife</b>
-            <span>$89</span>
+            <b>9-in-1 Vegetable Cutter</b>
+            <span>Rs. 900</span>
           </div>
-          <div class="hero__caption">Carbon steel · Walnut</div>
+          <div class="hero__caption">Kitchen essentials · Pakistan</div>
         </div>
       </div>
     </div>
@@ -378,12 +388,12 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
         <div class="reveal">
           <div class="eyebrow">Our story</div>
           <h2>Built for the long haul.</h2>
-          <p>We started in a two-burner kitchen with a broken peeler and a question: why does everything in the drawer fall apart? Everything we sell now is chosen because it can be repaired, sharpened, or re-seasoned — not replaced.</p>
+          <p>We started with a broken peeler and a question: why does everything in the drawer fall apart? Every tool we stock now is chosen because it earns its place — practical, durable, and priced for everyday use.</p>
           <ul class="editorial__list">
-            <li><span>01</span><div><b>Lifetime guarantee</b><small>If it fails under normal use, we replace it. No receipt required.</small></div></li>
-            <li><span>02</span><div><b>Repairable by design</b><small>Riveted, not glued. Sharpened, not discarded. Re-seasoned, not binned.</small></div></li>
-            <li><span>03</span><div><b>Honest materials</b><small>Carbon steel, cast iron, brass, oiled hardwood. No mystery coatings.</small></div></li>
-            <li><span>04</span><div><b>Carbon-neutral shipping</b><small>Plastic-free packaging, offset on every order, dispatched in 48 hours.</small></div></li>
+            <li><span>01</span><div><b>Cash on delivery</b><small>Pay when it arrives. No card needed, no risk.</small></div></li>
+            <li><span>02</span><div><b>7-day returns</b><small>Not right for your kitchen? Send it back within a week.</small></div></li>
+            <li><span>03</span><div><b>Nationwide shipping</b><small>Dispatched within 48 hours, tracked across Pakistan.</small></div></li>
+            <li><span>04</span><div><b>Tested in real kitchens</b><small>Every item is used by our team before it goes on the site.</small></div></li>
           </ul>
         </div>
       </div>
@@ -396,7 +406,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     <div class="footer__grid">
       <div>
         <div class="brand">Hearth <em>&amp;</em> Handle</div>
-        <p>Kitchenware made to be used, sharpened, and passed on. Based in Portland, shipping across the US.</p>
+        <p>Practical kitchen tools for everyday cooking. Based in Karachi, shipping nationwide.</p>
       </div>
       <div>
         <h4>Shop</h4>
@@ -411,8 +421,8 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
         <h4>Company</h4>
         <ul>
           <li><a href="#story">Our story</a></li>
-          <li><a href="#story">Materials</a></li>
           <li><a href="#story">Guarantee</a></li>
+          <li><a href="#story">Shipping</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -442,9 +452,9 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
   </div>
   <div class="drawer__body" id="cartBody"></div>
   <div class="drawer__foot" id="cartFoot" hidden>
-    <div class="cart-total"><span>Subtotal</span><b id="cartTotal">$0</b></div>
+    <div class="cart-total"><span>Subtotal</span><b id="cartTotal">Rs. 0</b></div>
     <button class="btn btn--block" id="checkoutBtn">Proceed to checkout</button>
-    <p style="font-size:11.5px;color:var(--muted);text-align:center;margin:12px 0 0">Taxes and shipping calculated at checkout.</p>
+    <p style="font-size:11.5px;color:var(--muted);text-align:center;margin:12px 0 0">Cash on delivery available nationwide.</p>
   </div>
 </aside>
 
@@ -509,7 +519,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
             <div class="frow">
               <div class="field field--full">
                 <label for="pfName">Product name</label>
-                <input id="pfName" type="text" placeholder="e.g. The Everyday Chef Knife">
+                <input id="pfName" type="text" placeholder="e.g. Manual Vegetable Chopper">
               </div>
             </div>
             <div class="frow">
@@ -518,14 +528,14 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
                 <select id="pfCategory"></select>
               </div>
               <div class="field">
-                <label for="pfPrice">Price</label>
-                <input id="pfPrice" type="number" min="0" step="0.01" placeholder="0.00">
+                <label for="pfPrice">Price (Rs.)</label>
+                <input id="pfPrice" type="number" min="0" step="0.01" placeholder="0">
               </div>
             </div>
             <div class="frow">
               <div class="field">
                 <label for="pfCompare">Compare-at price <span style="color:var(--muted);font-weight:400">(optional)</span></label>
-                <input id="pfCompare" type="number" min="0" step="0.01" placeholder="0.00">
+                <input id="pfCompare" type="number" min="0" step="0.01" placeholder="0">
               </div>
               <div class="field">
                 <label for="pfBadge">Badge <span style="color:var(--muted);font-weight:400">(optional)</span></label>
@@ -561,7 +571,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
           </div>
 
           <table class="atable">
-            <thead><tr><th style="width:60px"></th><th>Product</th><th style="width:110px">Price</th><th style="width:150px"></th></tr></thead>
+            <thead><tr><th style="width:60px"></th><th>Product</th><th style="width:120px">Price</th><th style="width:150px"></th></tr></thead>
             <tbody id="adminProductRows"></tbody>
           </table>
         </section>
@@ -578,7 +588,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
             <div class="frow">
               <div class="field">
                 <label for="catName">Category name</label>
-                <input id="catName" type="text" placeholder="e.g. Knives &amp; Cutlery">
+                <input id="catName" type="text" placeholder="e.g. Kitchen Tools">
               </div>
               <div class="field" style="justify-content:flex-end">
                 <button class="btn btn--sm" id="addCatBtn" style="align-self:flex-start;margin-top:auto">Add category</button>
@@ -600,17 +610,17 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
             <div class="frow">
               <div class="field">
                 <label for="stCurrency">Currency symbol</label>
-                <input id="stCurrency" type="text" maxlength="3" placeholder="$">
+                <input id="stCurrency" type="text" maxlength="5" placeholder="Rs. ">
               </div>
               <div class="field">
                 <label for="stWhatsapp">WhatsApp number for orders</label>
-                <input id="stWhatsapp" type="text" placeholder="15551234567 (digits only)">
+                <input id="stWhatsapp" type="text" placeholder="923001234567 (digits only)">
               </div>
             </div>
             <div class="frow">
               <div class="field field--full">
                 <label for="stAnnounce">Announcement bar text</label>
-                <input id="stAnnounce" type="text" placeholder="Free shipping on orders over $75">
+                <input id="stAnnounce" type="text" placeholder="Free delivery on orders over Rs. 2,500">
               </div>
             </div>
             <div class="form-actions">
@@ -641,9 +651,6 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
 (function () {
   'use strict';
 
-  /* ============================================================
-     GITHUB CONFIG
-     ============================================================ */
   const GH = {
     owner: 'hamzazahid-dev',
     repo:  'Hearth-Handle',
@@ -652,39 +659,124 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     branch: 'main'
   };
 
+  const CATALOG_VERSION = 2;
+
   const KEY = { cart: 'hh_cart_v1' };
 
   const DEFAULT_CATEGORIES = [
-    { id: 'c1', name: 'Knives & Cutlery' },
-    { id: 'c2', name: 'Cookware' },
-    { id: 'c3', name: 'Utensils' },
-    { id: 'c4', name: 'Tableware' },
-    { id: 'c5', name: 'Storage & Prep' }
+    { id: 'c1', name: 'Kitchen Tools' },
+    { id: 'c2', name: 'Food Prep' },
+    { id: 'c3', name: 'Storage & Organization' },
+    { id: 'c4', name: 'Home Essentials' }
   ];
 
   const DEFAULT_PRODUCTS = [
-    { id:'p1', name:'The Everyday Chef Knife', category:'c1', price:89, compareAt:0, badge:'Bestseller',
-      description:'A 8-inch carbon steel blade with a full tang and oiled walnut handle. Takes an edge in under a minute and holds it through a week of dinners.', image:null },
-    { id:'p2', name:'Cast Iron Skillet, 10"', category:'c2', price:74, compareAt:0, badge:'',
-      description:'Pre-seasoned, sand-cast in a single piece. Goes from hob to oven to campfire and gets better every time you use it.', image:null },
-    { id:'p3', name:'Walnut Spoon Set', category:'c3', price:32, compareAt:38, badge:'Sale',
-      description:'Three hand-carved serving spoons in oiled black walnut. Gentle on non-stick surfaces and pleasant to hold.', image:null },
-    { id:'p4', name:'Stoneware Dinner Plates (4)', category:'c4', price:68, compareAt:0, badge:'',
-      description:'Thrown and glazed by a small studio in Ohio. Each plate carries a slightly different rim — that is the point.', image:null },
-    { id:'p5', name:'Linen Apron', category:'c5', price:48, compareAt:0, badge:'New',
-      description:'Heavyweight washed linen with cross-back straps and two deep front pockets. Softens with every wash.', image:null },
-    { id:'p6', name:'Copper Saucepan, 2qt', category:'c2', price:145, compareAt:0, badge:'',
-      description:'1.5mm copper with a stainless lining and a riveted brass handle. Responsive enough for a hollandaise.', image:null },
-    { id:'p7', name:'End Grain Cutting Board', category:'c5', price:112, compareAt:0, badge:'',
-      description:'Maple and walnut end grain, finished with food-safe mineral oil and beeswax. Kind to your knife edges.', image:null },
-    { id:'p8', name:'Stainless Steel Tongs', category:'c3', price:24, compareAt:0, badge:'',
-      description:'Spring-loaded, scalloped tips, and a locking pull that does not slip. Dishwasher safe, rust proof.', image:null }
+    {
+      id: 'p1',
+      name: 'Manual Vegetable Chopper',
+      category: 'c2',
+      price: 450,
+      compareAt: 0,
+      badge: 'New',
+      description: 'Pull-string vegetable chopper with three interchangeable blades. Chops onions, tomatoes and herbs in seconds — no tears, no electricity.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Manual+Vegetable+Chopper'
+    },
+    {
+      id: 'p2',
+      name: 'Oil Spray Bottle',
+      category: 'c3',
+      price: 400,
+      compareAt: 0,
+      badge: '',
+      description: 'Refillable glass spray bottle for olive oil. Fine mist, no drips, even coating on salads and pans. Less oil, same flavour.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Oil+Spray+Bottle'
+    },
+    {
+      id: 'p3',
+      name: '3-in-1 Kitchen Sink Organizer',
+      category: 'c3',
+      price: 600,
+      compareAt: 0,
+      badge: '',
+      description: 'Three-compartment caddy for sponges, soap and brushes. Drains through the base and sits flat on the sink ledge.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=3-in-1+Sink+Organizer'
+    },
+    {
+      id: 'p4',
+      name: 'Rotary Vegetable Grater',
+      category: 'c1',
+      price: 1250,
+      compareAt: 0,
+      badge: '',
+      description: 'Drum grater with a hand crank and suction base. Grates cheese, carrots and potatoes cleanly with no knuckle risk.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Rotary+Vegetable+Grater'
+    },
+    {
+      id: 'p5',
+      name: '9-in-1 Vegetable Cutter',
+      category: 'c2',
+      price: 900,
+      compareAt: 0,
+      badge: 'Bestseller',
+      description: 'Nine interchangeable blades for slicing, dicing, julienne and shredding. Blades nest in the base for neat storage.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=9-in-1+Vegetable+Cutter'
+    },
+    {
+      id: 'p6',
+      name: 'Stainless Steel Garlic Crusher',
+      category: 'c1',
+      price: 250,
+      compareAt: 0,
+      badge: '',
+      description: 'Solid stainless steel press. Crushes cloves in one squeeze, hinges open for rinsing — no trapped skins.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Garlic+Crusher'
+    },
+    {
+      id: 'p7',
+      name: 'Silicone Ice Cube Tray',
+      category: 'c4',
+      price: 350,
+      compareAt: 0,
+      badge: '',
+      description: 'Flexible food-grade silicone tray with a lid. Twist to release, stackable, dishwasher safe.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Silicone+Ice+Cube+Tray'
+    },
+    {
+      id: 'p8',
+      name: 'Two-Tier Spice Rack',
+      category: 'c3',
+      price: 1200,
+      compareAt: 0,
+      badge: '',
+      description: 'Countertop spice rack with two stepped tiers and a rotating base. Keeps twelve jars visible and within reach.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Two-Tier+Spice+Rack'
+    },
+    {
+      id: 'p9',
+      name: 'Mini Bag Sealing Machine',
+      category: 'c3',
+      price: 450,
+      compareAt: 0,
+      badge: 'New',
+      description: 'Heat-seal clip that reseals foil and plastic packets in seconds. Runs on two AA batteries.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Bag+Sealing+Machine'
+    },
+    {
+      id: 'p10',
+      name: 'Vegetable Peeler & Julienne Cutter',
+      category: 'c1',
+      price: 25,
+      compareAt: 0,
+      badge: 'Sale',
+      description: 'Double-edged stainless peeler with a julienne slot on one side and a straight blade on the other.',
+      image: 'https://placehold.co/800x800/F3EDE4/14110E?text=Peeler+%26+Julienne'
+    }
   ];
 
   const DEFAULT_SETTINGS = {
-    currency: '$',
+    currency: 'Rs. ',
     whatsapp: '',
-    announce: 'Free shipping on orders over $75'
+    announce: 'Free delivery on orders over Rs. 2,500 · 7-day returns · Cash on delivery'
   };
 
   let products = [];
@@ -705,7 +797,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
 
   function money(n) {
     const num = Number(n) || 0;
-    const cur = settings.currency || '$';
+    const cur = settings.currency || 'Rs. ';
     const str = (num % 1 === 0) ? String(num) : num.toFixed(2);
     return cur + str;
   }
@@ -741,26 +833,43 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
   }
 
   /* ============================================================
-     GITHUB STORAGE  —  read raw, write via contents API
+     GITHUB STORAGE — read raw, write via contents API
+     Auto-migrates old store.json (no version field) to v2 catalogue.
      ============================================================ */
   async function loadData() {
     const url = 'https://raw.githubusercontent.com/' + GH.owner + '/' + GH.repo +
                 '/' + GH.branch + '/' + GH.path + '?t=' + Date.now();
+    let needMigration = false;
+
     try {
       const r = await fetch(url);
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const d = await r.json();
-      products   = Array.isArray(d.products)   ? d.products   : DEFAULT_PRODUCTS.slice();
-      categories = Array.isArray(d.categories) ? d.categories : DEFAULT_CATEGORIES.slice();
-      settings   = Object.assign({}, DEFAULT_SETTINGS, d.settings || {});
+
+      if (d && d.version === CATALOG_VERSION) {
+        products   = Array.isArray(d.products)   ? d.products   : DEFAULT_PRODUCTS.slice();
+        categories = Array.isArray(d.categories) ? d.categories : DEFAULT_CATEGORIES.slice();
+        settings   = Object.assign({}, DEFAULT_SETTINGS, d.settings || {});
+      } else {
+        // Old store.json format (no version) — replace with new catalogue
+        products   = DEFAULT_PRODUCTS.slice();
+        categories = DEFAULT_CATEGORIES.slice();
+        settings   = Object.assign({}, DEFAULT_SETTINGS);
+        needMigration = true;
+      }
     } catch (e) {
       products   = DEFAULT_PRODUCTS.slice();
       categories = DEFAULT_CATEGORIES.slice();
       settings   = Object.assign({}, DEFAULT_SETTINGS);
     }
+
     cart = readJSON(KEY.cart, []) || [];
     const catIds = categories.map(c => c.id);
     products.forEach(p => { if (!catIds.includes(p.category)) p.category = catIds[0] || 'c1'; });
+
+    if (needMigration) {
+      setTimeout(function () { saveAll().catch(function () {}); }, 800);
+    }
   }
 
   async function saveAll() {
@@ -775,9 +884,14 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     }
     const cur = await curRes.json();
 
-    const content = btoa(unescape(encodeURIComponent(
-      JSON.stringify({ products: products, categories: categories, settings: settings }, null, 2)
-    )));
+    const payload = {
+      version: CATALOG_VERSION,
+      products: products,
+      categories: categories,
+      settings: settings
+    };
+
+    const content = btoa(unescape(encodeURIComponent(JSON.stringify(payload, null, 2))));
 
     const putRes = await fetch(api, {
       method: 'PUT',
@@ -802,9 +916,6 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
   function saveSettings()   { return saveAll().catch(function () {}); }
   function saveCart()       { writeJSON(KEY.cart, cart); }
 
-  /* ============================================================
-     TOAST
-     ============================================================ */
   let toastTimer = null;
   function toast(msg) {
     const el = $('#toast');
@@ -879,7 +990,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
       '<p class="desc">' + esc(p.description || 'No description provided yet.') + '</p>' +
       '<div class="modal__price">' + money(p.price) + compare + '</div>' +
       '<button class="btn btn--block" data-add="' + esc(p.id) + '">Add to basket</button>' +
-      '<p style="font-size:12px;color:var(--muted);text-align:center;margin:14px 0 0">Free shipping over ' + money(75) + ' · 30-day returns</p>';
+      '<p style="font-size:12px;color:var(--muted);text-align:center;margin:14px 0 0">Free delivery over ' + money(2500) + ' · 7-day returns</p>';
     $('#productModal').classList.add('is-open');
   }
   function closeProduct() { $('#productModal').classList.remove('is-open'); }
@@ -958,7 +1069,8 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     renderProducts();
     renderCart();
     if (settings.announce) {
-      $('#announceBar').innerHTML = esc(settings.announce).replace(/\$75/g, '<b>$75</b>');
+      $('#announceBar').innerHTML = esc(settings.announce)
+        .replace(/Rs\. 2,500/g, '<b>Rs. 2,500</b>');
     }
   }
 
@@ -1035,7 +1147,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
   }
 
   function renderAdminStore() {
-    $('#stCurrency').value = settings.currency || '$';
+    $('#stCurrency').value = settings.currency || 'Rs. ';
     $('#stWhatsapp').value = settings.whatsapp || '';
     $('#stAnnounce').value = settings.announce || '';
   }
@@ -1246,7 +1358,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     });
 
     $('#saveStoreBtn').addEventListener('click', () => {
-      settings.currency = $('#stCurrency').value.trim() || '$';
+      settings.currency = $('#stCurrency').value.trim() || 'Rs. ';
       settings.whatsapp = $('#stWhatsapp').value.trim();
       settings.announce = $('#stAnnounce').value.trim();
       saveSettings();
@@ -1255,7 +1367,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     });
 
     $('#exportBtn').addEventListener('click', () => {
-      const payload = { exportedAt: new Date().toISOString(), products: products, categories: categories, settings: settings };
+      const payload = { version: CATALOG_VERSION, exportedAt: new Date().toISOString(), products: products, categories: categories, settings: settings };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
@@ -1287,7 +1399,7 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     });
 
     $('#resetBtn').addEventListener('click', () => {
-      if (!confirm('Reset the catalogue back to the default demo products? This cannot be undone.')) return;
+      if (!confirm('Reset the catalogue back to the default products? This cannot be undone.')) return;
       categories = DEFAULT_CATEGORIES.slice();
       products = DEFAULT_PRODUCTS.slice();
       settings = Object.assign({}, DEFAULT_SETTINGS);
@@ -1378,9 +1490,6 @@ body.loaded #loader{opacity:0;visibility:hidden;pointer-events:none}
     }
   }
 
-  /* ============================================================
-     ADMIN SHORTCUT  →  H, then A (no modifiers)
-     ============================================================ */
   let comboAt = 0;
   document.addEventListener('keydown', e => {
     if (!isDesktop()) return;
