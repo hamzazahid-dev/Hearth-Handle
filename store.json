@@ -1,1 +1,22 @@
-{"products":[],"categories":[],"settings":{}}
+{
+  "products": [
+    {"id":"p1","name":"The Everyday Chef Knife","category":"c1","price":89,"compareAt":0,"badge":"Bestseller","description":"An 8-inch carbon steel blade with a full tang and oiled walnut handle.","image":null},
+    {"id":"p2","name":"Cast Iron Skillet, 10\"","category":"c2","price":74,"compareAt":0,"badge":"","description":"Pre-seasoned, sand-cast in a single piece.","image":null},
+    {"id":"p3","name":"Walnut Spoon Set","category":"c3","price":32,"compareAt":38,"badge":"Sale","description":"Three hand-carved serving spoons in oiled black walnut.","image":null},
+    {"id":"p4","name":"Stoneware Dinner Plates (4)","category":"c4","price":68,"compareAt":0,"badge":"","description":"Thrown and glazed by a small studio in Ohio.","image":null},
+    {"id":"p5","name":"Linen Apron","category":"c5","price":48,"compareAt":0,"badge":"New","description":"Heavyweight washed linen with cross-back straps.","image":null},
+    {"id":"p6","name":"Copper Saucepan, 2qt","category":"c2","price":145,"compareAt":0,"badge":"","description":"1.5mm copper with a stainless lining and riveted brass handle.","image":null}
+  ],
+  "categories": [
+    {"id":"c1","name":"Knives & Cutlery"},
+    {"id":"c2","name":"Cookware"},
+    {"id":"c3","name":"Utensils"},
+    {"id":"c4","name":"Tableware"},
+    {"id":"c5","name":"Storage & Prep"}
+  ],
+  "settings": {
+    "currency": "$",
+    "whatsapp": "",
+    "announce": "Free shipping on orders over $75"
+  }
+}
